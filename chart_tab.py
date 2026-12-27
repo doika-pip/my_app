@@ -65,7 +65,7 @@ class ChartTab(QWidget):                   # вкладка 2 — фильтры
         if event.inaxes and hasattr(self, '_bars'):
             for bar, row in zip(self._bars, self._rows):
                 if bar.contains(event)[0]:
-                    self.setWindowTitle(
+                    self.window().setWindowTitle(
                         f'{row.type} {row.year}: {row.cost:.2f} руб')
                     break
 
